@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\l\\OneDrive - Estudiantes ITCR\\Documentos\\GitHub\\NutriTEC\\DB\\JsonDatabaseAPI\\JsonDatabaseAPI.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\l\\OneDrive - Estudiantes ITCR\\Documentos\\GitHub\\NutriTEC\\DB\\JsonDatabaseAPI\\JsonDatabaseAPI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\l\\OneDrive - Estudiantes ITCR\\Documentos\\GitHub\\NutriTEC\\DB\\JsonDatabaseAPI\\JsonDatabaseAPI.csproj",
+        "projectName": "JsonDatabaseAPI",
+        "projectPath": "C:\\Users\\l\\OneDrive - Estudiantes ITCR\\Documentos\\GitHub\\NutriTEC\\DB\\JsonDatabaseAPI\\JsonDatabaseAPI.csproj",
+        "packagesPath": "C:\\Users\\l\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\l\\OneDrive - Estudiantes ITCR\\Documentos\\GitHub\\NutriTEC\\DB\\JsonDatabaseAPI\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\l\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.100-rc.1.24452.12/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

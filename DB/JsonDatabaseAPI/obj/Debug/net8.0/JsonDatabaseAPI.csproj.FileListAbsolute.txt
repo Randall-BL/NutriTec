@@ -1,0 +1,204 @@
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.Development.json
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.json
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.exe
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.deps.json
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.runtimeconfig.json
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.dll
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.pdb
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.AssemblyReference.cache
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.GeneratedMSBuildEditorConfig.editorconfig
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfoInputs.cache
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfo.cs
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.CoreCompileInputs.cache
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cs
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cache
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.build.json
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.development.json
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.JsonDatabaseAPI.Microsoft.AspNetCore.StaticWebAssets.props
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.JsonDatabaseAPI.props
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.JsonDatabaseAPI.props
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.JsonDatabaseAPI.props
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.pack.json
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\scopedcss\bundle\JsonDatabaseAPI.styles.css
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonData.0ED9991D.Up2Date
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.dll
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\refint\JsonDatabaseAPI.dll
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.pdb
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.genruntimeconfig.cache
+d:\Documentos\Universidad\Bases\Tc3\DB\JsonDatabaseAPI\obj\Debug\net8.0\ref\JsonDatabaseAPI.dll
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.json
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.exe
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.deps.json
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.runtimeconfig.json
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.dll
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.pdb
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.AssemblyReference.cache
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfoInputs.cache
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfo.cs
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.CoreCompileInputs.cache
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.sourcelink.json
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.JsonDatabaseAPI.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.JsonDatabaseAPI.props
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.JsonDatabaseAPI.props
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.JsonDatabaseAPI.props
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\scopedcss\bundle\JsonDatabaseAPI.styles.css
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonData.0ED9991D.Up2Date
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.dll
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\refint\JsonDatabaseAPI.dll
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.pdb
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.genruntimeconfig.cache
+D:\Documentos\Universidad\Bases\Tc3\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\ref\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.exe
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.deps.json
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.runtimeconfig.json
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.pdb
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.AssemblyReference.cache
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfoInputs.cache
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfo.cs
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.CoreCompileInputs.cache
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.JsonDatabaseAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.JsonDatabaseAPI.props
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.JsonDatabaseAPI.props
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.JsonDatabaseAPI.props
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\scopedcss\bundle\JsonDatabaseAPI.styles.css
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonData.0ED9991D.Up2Date
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\refint\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.pdb
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.genruntimeconfig.cache
+C:\Users\YITAN\OneDrive\Escritorio\NutriTEC-YitanBranch\NutriTEC-YitanBranch\DB\JsonDatabaseAPI\obj\Debug\net8.0\ref\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.exe
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.deps.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.runtimeconfig.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.pdb
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.AssemblyReference.cache
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfoInputs.cache
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfo.cs
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.CoreCompileInputs.cache
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.JsonDatabaseAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.JsonDatabaseAPI.props
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.JsonDatabaseAPI.props
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.JsonDatabaseAPI.props
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\scopedcss\bundle\JsonDatabaseAPI.styles.css
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonData.0ED9991D.Up2Date
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\refint\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.pdb
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.genruntimeconfig.cache
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\DB\JsonDatabaseAPI\obj\Debug\net8.0\ref\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.exe
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.deps.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.runtimeconfig.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.pdb
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.AssemblyReference.cache
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfoInputs.cache
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfo.cs
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.CoreCompileInputs.cache
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.sourcelink.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.JsonDatabaseAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.JsonDatabaseAPI.props
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.JsonDatabaseAPI.props
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.JsonDatabaseAPI.props
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\scopedcss\bundle\JsonDatabaseAPI.styles.css
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonData.0ED9991D.Up2Date
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\refint\JsonDatabaseAPI.dll
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.pdb
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.genruntimeconfig.cache
+C:\Users\YITAN\OneDrive\Escritorio\TareaA\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\ref\JsonDatabaseAPI.dll
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.staticwebassets.endpoints.json
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.exe
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.deps.json
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.runtimeconfig.json
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.dll
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\JsonDatabaseAPI.pdb
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.AssemblyReference.cache
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfoInputs.cache
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.AssemblyInfo.cs
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.csproj.CoreCompileInputs.cache
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.sourcelink.json
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\scopedcss\bundle\JsonDatabaseAPI.styles.css
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.JsonDatabaseAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.JsonDatabaseAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.JsonDatabaseAPI.props
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.JsonDatabaseAPI.props
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.JsonDatabaseAPI.props
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonData.0ED9991D.Up2Date
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.dll
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\refint\JsonDatabaseAPI.dll
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.pdb
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\JsonDatabaseAPI.genruntimeconfig.cache
+C:\Users\l\OneDrive - Estudiantes ITCR\Documentos\GitHub\NutriTEC\DB\JsonDatabaseAPI\obj\Debug\net8.0\ref\JsonDatabaseAPI.dll

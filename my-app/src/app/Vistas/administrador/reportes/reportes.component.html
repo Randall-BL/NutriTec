@@ -1,0 +1,32 @@
+<div class="reportes-container">
+  <h2>Reporte de Cobro</h2>
+  <table>
+    <thead>
+    <tr>
+      <th>Tipo de Pago</th> <!-- Nueva columna para tipo de pago -->
+      <th>Email</th>
+      <th>Nombre Completo</th>
+      <th>Número de Tarjeta</th>
+      <th>Monto Total</th>
+      <th>Descuento</th>
+      <th>Monto Final</th>
+    </tr>
+    </thead>
+    <tbody id="reporte">
+    <tr *ngFor="let reporte of reportes">
+      <td>{{ reporte.tipoCobro }}</td> <!-- Muestra el tipo de cobro -->
+      <td>{{ reporte.email }}</td>
+      <td>{{ reporte.nombreCompleto }}</td>
+      <td>{{ reporte.tarjetaCredito }}</td>
+      <td>{{ reporte.montoTotal | currency:'USD' }}</td>
+      <td>{{ reporte.descuento | currency:'USD' }}</td>
+      <td>{{ reporte.montoFinal | currency:'USD' }}</td>
+    </tr>
+    </tbody>
+  </table>
+  <!-- Contenedor para centrar los botones -->
+  <div class="boton-container">
+    <button (click)="exportarReporte()">Exportar a PDF</button>
+    <button (click)="backToAdmin()" class="boton-volver">Volver</button>
+  </div>
+</div>

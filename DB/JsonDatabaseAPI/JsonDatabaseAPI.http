@@ -1,0 +1,6 @@
+@JsonDatabaseAPI_HostAddress = http://localhost:5210
+
+GET {{JsonDatabaseAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

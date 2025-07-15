@@ -1,0 +1,50 @@
+<div class="platillos-container">
+  <h2>Gestion de productos/platillos</h2>
+  <form (ngSubmit)="Enviar()">
+
+    <p class="campo-requerido-texto">* Campo requerido</p>
+
+    <div class="form-container">
+      <div class="form-left">
+        <label for="codigoBarras">Código de Barras: <span class="asterisco">*</span></label>
+        <input type="text" id="codigoBarras" name="codigoBarras" [(ngModel)]="codigoBarras" required placeholder="Ej: 7792103434890">
+
+        <label for="descripcion">Descripción: <span class="asterisco">*</span></label>
+        <input type="text" id="descripcion" name="descripcion" [(ngModel)]="descripcion" required placeholder="Ej: Descripción del producto/platillo">
+
+        <label for="tam">Tamaño de la porción: <span class="asterisco">*</span></label>
+        <input type="text" id="tam" name="tam" [(ngModel)]="tamanoPorcion" required placeholder="Ej: 5 (g/ml)">
+
+        <label for="energiaKcal">Energía: <span class="asterisco">*</span></label>
+        <input type="number" id="energiaKcal" name="energiaKcal" [(ngModel)]="energiaKcal" required placeholder="Ej: 300 (kcal)">
+
+        <label for="grasaG">Grasa: <span class="asterisco">*</span></label>
+        <input type="number" id="grasaG" name="grasaG" [(ngModel)]="grasaG" required placeholder="Ej: 3 (g)">
+
+      </div>
+
+      <div class="form-right">
+        <label for="sodioMg">Sodio: <span class="asterisco">*</span></label>
+        <input type="number" id="sodioMg" name="sodioMg" [(ngModel)]="sodioMg" required placeholder="Ej: 3 (g)">
+
+        <label for="carbohidratosG">Carbohidratos: <span class="asterisco">*</span></label>
+        <input type="number" id="carbohidratosG" name="carbohidratosG" [(ngModel)]="carbohidratosG" required placeholder="Ej: 9 (g)">
+
+        <label for="proteinaG">Proteína: <span class="asterisco">*</span></label>
+        <input type="number" id="proteinaG" name="proteinaG" [(ngModel)]="proteinaG" required placeholder="Ej: 250 (g)">
+
+        <label for="vitaminas">Vitaminas: <span class="asterisco">*</span></label>
+        <input type="text" id="vitaminas" name="vitaminas" [(ngModel)]="vitaminas" required placeholder="Ej: A, B. D">
+
+        <label for="calcioMg">Calcio: <span class="asterisco">*</span></label>
+        <input type="number" id="calcioMg" name="calcioMg" [(ngModel)]="calcioMg" required placeholder="Ej: 100 (mg)">
+
+        <label for="hierroMg">Hierro: <span class="asterisco">*</span></label>
+        <input type="number" id="hierroMg" name="hierroMg" [(ngModel)]="hierroMg" required placeholder="Ej: 25 (mg)">
+      </div>
+    </div>
+    <button type="submit">Registrar Producto</button>
+  </form>
+
+  <button (click)="backToNutricionista()" class="boton-volver">Volver</button>
+</div>

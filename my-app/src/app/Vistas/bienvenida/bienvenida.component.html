@@ -1,0 +1,34 @@
+<div class = "container-fluid position-absolute">
+  <div class = "bienvenida-content">
+    <h1>¡Bienvenido a NutriTEC!</h1>
+
+      <!--Selección del tipo de usuario para el registro-->
+      <div>
+        <h3>¿Es tu primera vez en la aplicación? Selecciona tu rol y el botón Registrarme.</h3>
+        <div>
+          <input type="radio" id="tipoR1" name="tipoUsuarioR" value="1" [(ngModel)]="tipoUsuarioR">
+          <label for="tipoR1">Nutricionista</label>
+
+          <input type="radio" id="tipoR2" name="tipoUsuarioR" value="2" [(ngModel)]="tipoUsuarioR">
+          <label for="tipoR2">Cliente</label>
+
+          <button (click)="navigateToregistro()">Registrarme</button>
+
+          <!--Selección del tipo de usuario para el inicio de sesión-->
+
+          <h3>Si ya tienes una cuenta selecciona tu rol e inicia sesión.</h3>
+
+          <input type="radio" id="tipo1" name="tipoUsuario" value="1" [(ngModel)]="tipoUsuario">
+          <label for="tipo1">Nutricionista</label>
+
+          <input type="radio" id="tipo2" name="tipoUsuario" value="2" [(ngModel)]="tipoUsuario">
+          <label for="tipo2">Cliente</label>
+
+          <input type="radio" id="tipo3" name="tipoUsuario" value="3" [(ngModel)]="tipoUsuario">
+          <label for="tipo3">Administrador</label>
+
+          <button (click)="navigateToinicio()">Iniciar Sesión</button>
+        </div>
+      </div>
+  </div>
+</div>

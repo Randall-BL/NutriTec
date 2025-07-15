@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "Email": "nuevo@example.com",
+    "Password": "hashed_password",
+    "TipoUsuario": "admin",
+    "CreatedAt": "2024-09-15T12:00:00"
+  },
+  {
+    "Id": 2,
+    "Email": "sisisisis",
+    "Password": "guguiiii",
+    "TipoUsuario": "aaaaaaaa",
+    "CreatedAt": "2024-09-15T12:00:00"
+  }
+]

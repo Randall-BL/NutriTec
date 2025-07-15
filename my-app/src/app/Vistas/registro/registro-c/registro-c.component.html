@@ -1,0 +1,71 @@
+<div class="registro-container">
+  <h2>Registro para Cliente</h2>
+  <form (ngSubmit)="Enviar()">
+
+    <!-- Indicador de campos requeridos -->
+    <p class="campo-requerido-texto">* Campo requerido</p>
+
+    <div class="form-container">
+      <div class="form-left">
+
+        <label for="nombre">Nombre: <span class="asterisco">*</span></label>
+        <input type="text" id="nombre" name="nombre" [(ngModel)]="nombre" required placeholder="Ej: Juan Diego">
+
+        <label for="apellido1">Primer Apellido: <span class="asterisco">*</span></label>
+        <input type="text" id="apellido1" name="apellido1" [(ngModel)]="apellido1" required placeholder="Ej: Pérez">
+
+        <label for="apellido2">Segundo Apellido: <span class="asterisco">*</span></label>
+        <input type="text" id="apellido2" name="apellido2" [(ngModel)]="apellido2" required placeholder="Ej: Soto">
+
+        <label for="fechaNacimiento">Fecha de Nacimiento: <span class="asterisco">*</span></label>
+        <input type="date" id="fechaNacimiento" name="fechaNacimiento" [(ngModel)]="fechaNacimiento" (change)="calcularEdad()" required>
+
+        <label for="edad">Edad: <span class="asterisco">*</span></label>
+        <input type="number" id="edad" name="edad" [(ngModel)]="edad" required placeholder="La edad se autocompleta al ingresar la fecha de nacimiento" readonly>
+
+        <label for="pais">País: <span class="asterisco">*</span></label>
+        <input type="text" id="pais" name="pais" [(ngModel)]="pais" required placeholder="Ej: Costa Rica">
+
+        <label for="peso">Peso: <span class="asterisco">*</span></label>
+        <input type="number" id="peso" name="peso" [(ngModel)]="peso" required placeholder="Ej: 60 (kg)">
+
+        <label for="imc">IMC: <span class="asterisco">*</span></label>
+        <input type="number" id="imc" name="imc" [(ngModel)]="imc" required placeholder="Ej: 20.5 (%)">
+
+      </div>
+
+      <div class="form-right">
+
+        <label for="cintura">Medida Cintura: <span class="asterisco">*</span></label>
+        <input type="number" id="cintura" name="cintura" [(ngModel)]="cintura" required placeholder="Ej: 75 (cm)">
+
+        <label for="cuello">Medida Cuello: <span class="asterisco">*</span></label>
+        <input type="number" id="cuello" name="cuello" [(ngModel)]="cuello" required placeholder="Ej: 27 (cm)">
+
+        <label for="caderas">Medida Caderas: <span class="asterisco">*</span></label>
+        <input type="number" id="caderas" name="caderas" [(ngModel)]="caderas" required placeholder="Ej: 80 (cm)">
+
+        <label for="musculo">% Musculo: <span class="asterisco">*</span></label>
+        <input type="number" id="musculo" name="musculo" [(ngModel)]="musculo" required placeholder="Ej: 28 (%)">
+
+        <label for="grasa">% Grasa: <span class="asterisco">*</span></label>
+        <input type="number" id="grasa" name="grasa" [(ngModel)]="grasa" required placeholder="Ej: 9 (%)">
+
+        <label for="consumo">Consumo diario máximo de calorías: <span class="asterisco">*</span></label>
+        <input type="number" id="consumo" name="consumo" [(ngModel)]="consumo" required placeholder="Ej: 1750 (kCal)">
+
+        <label for="email">Correo: <span class="asterisco">*</span></label>
+        <input type="email" id="email" name="email" [(ngModel)]="email" required placeholder="juandiperez@dominio.com">
+
+        <label for="password">Contraseña: <span class="asterisco">*</span></label>
+        <div class="password-container">
+          <input type="password" id="password" name="password" [(ngModel)]="password" required placeholder="Ingrese su contraseña">
+          <button type="button" (click)="alternarVisibilidadpassword()">👁️</button>
+        </div>
+      </div>
+    </div>
+    <button type="submit">Registrarse</button>
+  </form>
+
+  <button (click)="backTobienvenida()" class="boton-volver" >Volver</button>
+</div>

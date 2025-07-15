@@ -1,0 +1,70 @@
+<div class="registro-container">
+  <h2>Registro para Nutricionista</h2>
+  <form (ngSubmit)="Enviar()">
+
+    <!-- Indicador de campos requeridos -->
+    <p class="campo-requerido-texto">* Campo requerido</p>
+
+    <div class="form-container">
+      <div class="form-left">
+        <label for="cedula">Número de Cédula: <span class="asterisco">*</span></label>
+        <input type="text" id="cedula" name="cedula" [(ngModel)]="cedula" required placeholder="Ej: 123456789">
+
+        <label for="nombre">Nombre: <span class="asterisco">*</span></label>
+        <input type="text" id="nombre" name="nombre" [(ngModel)]="nombre" required placeholder="Ej: Juan Diego">
+
+        <label for="apellido1">Primer Apellido: <span class="asterisco">*</span></label>
+        <input type="text" id="apellido1" name="apellido1" [(ngModel)]="apellido1" required placeholder="Ej: Pérez">
+
+        <label for="apellido2">Segundo Apellido: <span class="asterisco">*</span></label>
+        <input type="text" id="apellido2" name="apellido2" [(ngModel)]="apellido2" required placeholder="Ej: Soto">
+
+        <label for="codigoNutricionista">Código de Nutricionista: <span class="asterisco">*</span></label>
+        <input type="text" id="codigoNutricionista" name="codigoNutricionista" [(ngModel)]="codigoNutricionista" required placeholder="Ej: MED12345">
+
+        <label for="fechaNacimiento">Fecha de Nacimiento: <span class="asterisco">*</span></label>
+        <input type="date" id="fechaNacimiento" name="fechaNacimiento" [(ngModel)]="fechaNacimiento" (change)="calcularEdad()" required>
+
+        <label for="edad">Edad: <span class="asterisco">*</span></label>
+        <input type="number" id="edad" name="edad" [(ngModel)]="edad" required placeholder="La edad se autocompleta al ingresar la fecha de nacimiento" readonly>
+      </div>
+
+      <div class="form-right">
+        <label for="peso">Peso: <span class="asterisco">*</span></label>
+        <input type="number" id="peso" name="peso" [(ngModel)]="peso" required placeholder="Ej: 60 (kg)">
+
+        <label for="imc">IMC: <span class="asterisco">*</span></label>
+        <input type="number" id="imc" name="imc" [(ngModel)]="imc" required placeholder="Ej: 20.5 (%)">
+
+        <label for="direccion">Dirección: <span class="asterisco">*</span></label>
+        <input type="text" id="direccion" name="direccion" [(ngModel)]="direccion" required placeholder="Ej: San José">
+
+        <!-- Actualizamos el campo de Foto para que acepte una URL -->
+        <label for="fotoUrl">URL de la Foto: <span class="asterisco">*</span></label>
+        <input type="url" id="fotoUrl" name="fotoUrl" [(ngModel)]="fotoUrl" required placeholder="https://ejemplo.com/imagen.jpg">
+
+        <label for="tarjetaCredito">Número de Tarjeta de Crédito: <span class="asterisco">*</span></label>
+        <input type="text" id="tarjetaCredito" name="tarjetaCredito" [(ngModel)]="tarjetaCredito" required placeholder="Ej: 4111111111111111">
+
+        <label for="tipoCobro">Tipo de Cobro: <span class="asterisco">*</span></label>
+        <select id="tipoCobro" name="tipoCobro" [(ngModel)]="tipoCobro" required>
+          <option value="semanal">Semanal</option>
+          <option value="mensual">Mensual</option>
+          <option value="anual">Anual</option>
+        </select>
+
+        <label for="email">Correo: <span class="asterisco">*</span></label>
+        <input type="email" id="email" name="email" [(ngModel)]="email" required placeholder="juandiperez@dominio.com">
+
+        <label for="password">Contraseña: <span class="asterisco">*</span></label>
+        <div class="password-container">
+          <input type="password" id="password" name="password" [(ngModel)]="password" required placeholder="Ingrese su contraseña">
+          <button type="button" (click)="alternarVisibilidadpassword()">👁️</button>
+        </div>
+      </div>
+    </div>
+    <button type="submit">Registrarse</button>
+  </form>
+
+  <button (click)="backTobienvenida()" class="boton-volver" >Volver</button>
+</div>
